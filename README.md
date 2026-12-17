@@ -1,12 +1,14 @@
 # climate-impacts-legumes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25322497.svg)](https://doi.org/10.5281/zenodo.25322497)
+
 Reproducible analysis for Chapter 1 of my PhD thesis: a systematic meta-analysis of crop model projections for grain legumes in Africa, with maize as a benchmark.
 
 > Joshi, N., van Loon, M.P., Descheemaeker, K., Ramirez-Villegas, J., Rosenstock, T., Steward, P. *Climate Change Impacts on Legume Yield in Africa: A Meta-Analysis of Crop Model Projections.* In review.
 
 The evidence base is 658 crop model runs from 35 studies, covering 10 legume species in 22 African countries. Each record is one model run: crop, site, climate scenario, time horizon, adaptation practice and projected yield change.
 
-**Code (archived):** Zenodo DOI added with the first release. Licence: MIT (see `LICENSE`); citation details in `CITATION.cff`.
+**Code (archived):** Joshi, N., van Loon, M.P., Descheemaeker, K., Ramirez-Villegas, J., Rosenstock, T., Steward, P. (2026). *climate-impacts-legumes* (all versions). Zenodo. https://doi.org/10.5281/zenodo.25322497 (v1.0.0: https://doi.org/10.5281/zenodo.25322498). Licence: MIT (see `LICENSE`); citation details in `CITATION.cff`.
 
 **Dataset (archived):** Joshi, N. (2026). *Projected Climate Impacts on Crop Yields in Africa.* Harvard Dataverse. https://doi.org/10.7910/DVN/SELOFD
 
