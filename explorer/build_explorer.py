@@ -1,6 +1,6 @@
 """Build the crop yield explorer page (Yield-projections_explorer.html).
 
-Usage: python explorer/build_explorer.py <xlsx> <africa.geojson> <data.json> [template.html out.html]
+Usage: python explorer/build_explorer.py data/yield_projections_nexgddp_ensemble.xlsx <africa.geojson> <data.json> [template.html out.html]
 The Africa outline comes from explorer/africa_outline.R (rnaturalearth).
 
 Replicates the bootstrapping.R approach: dp ~ poly(dt, 2) per adaptation group,

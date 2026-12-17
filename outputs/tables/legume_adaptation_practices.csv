@@ -1,0 +1,78 @@
+Reference,CO2_modelled,Practice,Adaptation_type
+"Adusei et al, 2023",Yes,Cultivar,Combined
+"Adusei et al, 2023",Yes,Fertiliser,Combined
+"Adusei et al, 2023",Yes,Irrigation,Combined
+"Adusei et al, 2023",Yes,Planting Time,Combined
+"Adusei et al, 2023",Yes,Soil Organic Matter Management,Combined
+"Alvar-Beltran, 2023",Yes,Planting Time,Early Planting
+"Alvar-Beltran, 2023",Yes,Planting Time,Late Planting
+"Bogale et al, 2021",Yes,Cultivar,No
+"Durodola & Mourad, 2020",Yes,Cultivar,Combined
+"Durodola & Mourad, 2020",Yes,Fertiliser,Combined
+"Durodola & Mourad, 2020",Yes,Soil Organic Matter Management,Combined
+"Faye et al., 2018a",No,Cultivar,Combined
+"Faye et al., 2018a",Yes,Cultivar,Combined
+"Faye et al., 2018a",No,Fertiliser,Combined
+"Faye et al., 2018a",Yes,Fertiliser,Combined
+"Faye et al., 2018a",No,Irrigation,Combined
+"Faye et al., 2018a",Yes,Irrigation,Combined
+"Gbetibouo et al., 2005",Yes,Irrigation,Irrigation
+"Kephe et al., 2024",Yes,Cultivar,Combined
+"Kephe et al., 2024",Yes,Fertiliser,Combined
+"Kephe et al., 2024",Yes,Tillage,Combined
+"Laux et al, 2010",Yes,Planting Time,Early Planting
+"MacCarthy et al, 2022",Yes,Cultivar,Combined
+"MacCarthy et al, 2022",Yes,Planting Time,Combined
+"Mohammed & Feleke, 2022",Yes,Irrigation,Irrigation
+"Mohammed & Feleke, 2022",Yes,Irrigation,Combined
+"Mohammed & Feleke, 2022",Yes,Planting Time,Early Planting
+"Mohammed & Feleke, 2022",Yes,Planting Time,Combined
+"Mohammed & Feleke, 2022",Yes,Planting Time,Late Planting
+"Mohammed et al, 2017",Yes,Cultivar,Cultivar
+"Mohammed et al, 2017",Yes,Cultivar,Combined (-20 days planting)
+"Mohammed et al, 2017",Yes,Cultivar,Combined (-10 days planting)
+"Mohammed et al, 2017",Yes,Cultivar,Combined (+10 days planting)
+"Mohammed et al, 2017",Yes,Cultivar,Combined (+20 days planting)
+"Mohammed et al, 2017",Yes,Cultivar,Cultivar (SD)
+"Mohammed et al, 2017",Yes,Cultivar,Combined (SD -20 days planting)
+"Mohammed et al, 2017",Yes,Cultivar,Combined (SD -10 days planting)
+"Mohammed et al, 2017",Yes,Cultivar,Combined (SD +10 days planting)
+"Mohammed et al, 2017",Yes,Cultivar,Combined (SD +20 days planting)
+"Mohammed et al, 2017",Yes,Cultivar,Cultivar (LD)
+"Mohammed et al, 2017",Yes,Cultivar,Combined (LD -20 days planting)
+"Mohammed et al, 2017",Yes,Cultivar,Combined (LD -10 days planting)
+"Mohammed et al, 2017",Yes,Cultivar,Combined (LD +10 days planting)
+"Mohammed et al, 2017",Yes,Cultivar,Combined (LD +20 days planting)
+"Mohammed et al, 2017",Yes,Irrigation,Irrigation
+"Mohammed et al, 2017",Yes,Planting Time,Combined (-20 days planting)
+"Mohammed et al, 2017",Yes,Planting Time,Combined (-10 days planting)
+"Mohammed et al, 2017",Yes,Planting Time,Combined (+10 days planting)
+"Mohammed et al, 2017",Yes,Planting Time,Combined (+20 days planting)
+"Mohammed et al, 2017",Yes,Planting Time,Cultivar (SD)
+"Mohammed et al, 2017",Yes,Planting Time,Combined (SD -20 days planting)
+"Mohammed et al, 2017",Yes,Planting Time,Combined (SD -10 days planting)
+"Mohammed et al, 2017",Yes,Planting Time,Combined (SD +10 days planting)
+"Mohammed et al, 2017",Yes,Planting Time,Combined (SD +20 days planting)
+"Mohammed et al, 2017",Yes,Planting Time,Cultivar (LD)
+"Mohammed et al, 2017",Yes,Planting Time,Combined (LD -20 days planting)
+"Mohammed et al, 2017",Yes,Planting Time,Combined (LD -10 days planting)
+"Mohammed et al, 2017",Yes,Planting Time,Combined (LD +10 days planting)
+"Mohammed et al, 2017",Yes,Planting Time,Combined (LD +20 days planting)
+"Mugo at al, 2023",No,Cultivar,Combined
+"Mugo at al, 2023",No,Fertiliser,Combined
+"Mugo at al, 2023",No,Others,Combined
+"Mugo at al, 2023",No,Tillage,Combined
+"Nkwasa at al, 2023",Yes,Cultivar,Cultivar
+"Nkwasa at al, 2023",Yes,Irrigation,No
+"Nkwasa at al, 2023",Yes,Irrigation,Cultivar
+"Olabanji et al, 2021",Yes,Irrigation,Combined
+"Olabanji et al, 2021",Yes,Planting Time,Combined
+"Singh et al, 2014",Yes,Cultivar,Cultivar- Short duration
+"Singh et al, 2014",Yes,Cultivar,Cultivar- Long duration
+"Tan et al, 2010",NA,Fertiliser,Medium Fertilizer
+"Tan et al, 2010",NA,Fertiliser,High Fertilizer
+"Thornton et al., 2009",Yes,Cultivar,Combined
+"Thornton et al., 2009",Yes,Fertiliser,Combined
+"Thornton et al., 2009",Yes,Planting Time,Combined
+"Tingem & Rivington, 2009",NA,Cultivar,Cultivar
+"Tingem & Rivington, 2009",NA,Planting Time,No

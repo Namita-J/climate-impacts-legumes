@@ -2,7 +2,12 @@
 .Rhistory
 .RData
 .Ruserdata
+Rplots.pdf
 
-# Large data files (exceed GitHub's size limits)
+# NEX-GDDP-CMIP6 rasters for scripts/02_climate_deltas.R (about 150 MB)
+data/nexgddp/
+
+# Large local files that exceed GitHub's size limits
 Yield_Predictions/yield_predictions_data.xlsx
 excel_data/spam2020V1r2_SSA_Y_TL.csv
+r_scripts/.Rhistory
