@@ -6,6 +6,8 @@ Reproducible analysis for Chapter 1 of my PhD thesis: a systematic meta-analysis
 
 The evidence base is 658 crop model runs from 35 studies, covering 10 legume species in 22 African countries. Each record is one model run: crop, site, climate scenario, time horizon, adaptation practice and projected yield change.
 
+**Code (archived):** Zenodo DOI added with the first release. Licence: MIT (see `LICENSE`); citation details in `CITATION.cff`.
+
 **Dataset (archived):** Joshi, N. (2026). *Projected Climate Impacts on Crop Yields in Africa.* Harvard Dataverse. https://doi.org/10.7910/DVN/SELOFD
 
 ## Repository layout

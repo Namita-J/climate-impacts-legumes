@@ -1,0 +1,18 @@
+{
+  "title": "climate-impacts-legumes: analysis code for 'Climate Change Impacts on Legume Yield in Africa: A Meta-Analysis of Crop Model Projections'",
+  "upload_type": "software",
+  "description": "R code for a systematic meta-analysis of crop model projections for grain legumes in Africa, with maize as a benchmark: climate harmonisation against NEX-GDDP-CMIP6, a generalised additive mixed model of yield change, bootstrapped yield response curves, adaptation benefits and digestible protein yield. The data are archived in Harvard Dataverse (doi:10.7910/DVN/SELOFD). Chapter 1 of Namita Joshi's PhD thesis at Wageningen University & Research.",
+  "creators": [
+    {"name": "Joshi, Namita", "affiliation": "Wageningen University & Research; International Center for Tropical Agriculture (CIAT)"},
+    {"name": "van Loon, Marloes P.", "affiliation": "Wageningen University & Research"},
+    {"name": "Descheemaeker, Katrien", "affiliation": "Wageningen University & Research"},
+    {"name": "Ramirez-Villegas, Julian", "affiliation": "Wageningen University & Research; Bioversity International"},
+    {"name": "Rosenstock, Todd", "affiliation": "CGIAR Climate Action"},
+    {"name": "Steward, Peter", "affiliation": "International Center for Tropical Agriculture (CIAT)"}
+  ],
+  "license": "MIT",
+  "keywords": ["climate change", "crop modelling", "grain legumes", "climate adaptation", "food security", "protein yield", "sub-Saharan Africa", "meta-analysis"],
+  "related_identifiers": [
+    {"identifier": "10.7910/DVN/SELOFD", "relation": "references", "resource_type": "dataset", "scheme": "doi"}
+  ]
+}

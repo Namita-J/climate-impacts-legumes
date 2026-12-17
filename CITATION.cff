@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "climate-impacts-legumes: analysis code for 'Climate Change Impacts on Legume Yield in Africa: A Meta-Analysis of Crop Model Projections'"
+type: software
+license: MIT
+repository-code: "https://github.com/Namita-J/climate-impacts-legumes"
+authors:
+  - family-names: Joshi
+    given-names: Namita
+    affiliation: "Wageningen University & Research"
+  - family-names: van Loon
+    given-names: Marloes P.
+    affiliation: "Wageningen University & Research"
+  - family-names: Descheemaeker
+    given-names: Katrien
+    affiliation: "Wageningen University & Research"
+  - family-names: Ramirez-Villegas
+    given-names: Julian
+    affiliation: "Wageningen University & Research"
+  - family-names: Rosenstock
+    given-names: Todd
+    affiliation: "CGIAR Climate Action"
+  - family-names: Steward
+    given-names: Peter
+    affiliation: "International Center for Tropical Agriculture (CIAT)"
+references:
+  - type: dataset
+    title: "Projected Climate Impacts on Crop Yields in Africa"
+    authors:
+      - family-names: Joshi
+        given-names: Namita
+    year: 2026
+    doi: "10.7910/DVN/SELOFD"
+    publisher:
+      name: "Harvard Dataverse"
