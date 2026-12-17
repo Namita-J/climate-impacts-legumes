@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 title: "climate-impacts-legumes: analysis code for 'Climate Change Impacts on Legume Yield in Africa: A Meta-Analysis of Crop Model Projections'"
 type: software
+doi: "10.5281/zenodo.25322497"
 license: MIT
 repository-code: "https://github.com/Namita-J/climate-impacts-legumes"
 authors:
